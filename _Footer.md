@@ -56,21 +56,6 @@ This wiki will contain the information gathered as well the road plan to develop
    - Provide comprehensive documentation to guide users through the program's functionalities.
    - Offer support channels, such as chat or email, to assist users with any questions or issues they may encounter.
 
-## Cloud Services by provider (IaaS)
-
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-57c0dc57-7fff-f365-c5b8-333f7d3017c4"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:13.999999999999998pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Cloud Services Comparison</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
-Category | AWS | Azure | Google Cloud | Oracle Cloud
--- | -- | -- | -- | --
-Compute | - EC2 - Lambda - Elastic Beanstalk - ECS | - Azure Virtual Machines - Azure Kubernetes Service (AKS) - Azure Functions - Azure App Service | - Compute Engine - Google Kubernetes Engine (GKE) - App Engine - Cloud Functions | - Oracle Cloud VMs - Oracle Cloud Bare Metal Instances - Oracle Container Engine for Kubernetes - Oracle Functions
-Storage | - S3 - EBS - Elastic File System - Glacier | - Azure Blob Storage - Azure File Storage - Azure Queue Storage - Azure Table Storage | - Google Cloud Storage - Persistent Disk - Filestore - Local SSD | - Oracle Cloud Object Storage - Oracle Cloud Block Volumes - Oracle Cloud File Storage - Oracle Archive Storage
-Databases | - RDS-PostgreSQL-NoSQL - DynamoDB - ElastiCache - Aurora | - Azure SQL Database - Azure Cosmos DB - Azure Database for MySQL- NoSQL - Azure Database for PostgreSQL | - Cloud SQL - Cloud Spanner - Cloud Bigtable - Firestore | - Oracle Autonomous Database - Oracle Exadata Cloud Service - Oracle MySQL Database Service - Oracle NoSQL Database Cloud Service
-Networking | - VPC - Route 53 - CloudFront - Direct Connect | - Azure CDN- Azure Virtual Network - Azure DNS - Azure ExpressRoute | - Google Cloud DNS - Cloud Load Balancing - Cloud CDN - Cloud Interconnect- Virtual Private Cloud (VPC) | - Oracle Virtual Cloud Network (VCN) - Oracle FastConnect - Oracle Cloud Load Balancer - Oracle DNS
-
-</div></b><!--EndFragment-->
-</body>
-</html>
 
 
 
