@@ -12,41 +12,39 @@ Healthcare, Education, and Non-Profit Organizations (e.g., Patient data systems,
 2.  Compute Type:
 How many users do you expect to have accessing your services simultaneously?
 	( Example ): Drop down
-1 vCPU  - 2 RAM ( Standard) 
-2 vCPU  - 4 RAM ( Standard) 
-4 vCPU  - 16 RAM ( Standard) 
-8 vCPU  - 32 RAM ( Standard) 
+* 1 vCPU  - 2 RAM ( Standard) 
+* 2 vCPU  - 4 RAM ( Standard) 
+* 4 vCPU  - 16 RAM ( Standard) 
+* 8 vCPU  - 32 RAM ( Standard) 
 3.	Database Type:
 Question: "What type of database services are you looking for?"Relational (SQL)
-NoSQL
-PostgreSQL
-SQL
-No database is required
+* NoSQL
+* PostgreSQL
+* SQL
+* No database is required
 4.	Database Scale:
 Question: "What is the expected size of your database?"
-Small (under 1 TB)
+* Small (under 1 TB)
 Reference Q1 & 2, or 6 & 11??
-Medium (1-10 TB)
+* Medium (1-10 TB)
 Reference Q1 & 2, or 6 & 11??
-Large (10-100 TB)
+* Large (10-100 TB)
 Reference Q1 & 2, or 6 & 11??
-Very large (over 100 TB)
+* Very large (over 100 TB)
 Reference Q1 & 2, or 6 & 11??
-Not sure/No specific requirements (Standard)
+* Not sure/No specific requirements (Standard)
 Reference Q1 & 2, or 6 & 11??
 5.	Storage Type:
 Question: "Which type of cloud storage do you require?"
-Object storage (), can accessed online on the web
-
-
-File storage (EFS, Elastic File Storage)
-Block storage. (EBS)
-No Storage Required
+* Object storage (), can accessed online on the web
+* File storage (EFS, Elastic File Storage)
+* Block storage. (EBS)
+* No Storage Required
 Question: "Expected size of the storage you need”
-10 - 100 GB
-100 GB - 1 TB
-1 TB - 10 TB
-Over 10 TB
+* 10 - 100 GB
+* 100 GB - 1 TB
+* 1 TB - 10 TB
+* Over 10 TB
 6. 	Question: "Which type of storage do you require?"
 High Volume Storage (e.g., for large-scale data storage needs)
 Fast Access Storage (e.g., for real-time data access and high-performance computing)
