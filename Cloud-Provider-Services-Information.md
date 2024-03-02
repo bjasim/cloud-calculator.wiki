@@ -14,7 +14,7 @@ https://www.oracle.com/ca-en/cloud/price-list/
 ### Pricing API:
 https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/
 
-More API Information:
+API Information:
 https://docs.oracle.com/en-us/iaas/Content/Billing/Tasks/signingup_topic-Estimating_Costs.htm#accessing_list_pricing
 
 ### OCI-Python-SDK:
