@@ -18,6 +18,29 @@ More API Information:
 
 https://docs.oracle.com/en-us/iaas/Content/Billing/Tasks/signingup_topic-Estimating_Costs.htm#accessing_list_pricing
 
+Sample Response:
+{
+    "items": [
+        {
+            "partNumber": "B88298",
+            "displayName": "Oracle WebCenter Portal Cloud Service",
+            "metricName": "OCPU Per Hour",
+            "serviceCategory": "WebCenter Portal",
+            "prices": [
+                {
+                    "currencyCode": "USD",
+                    "prices": [
+                        {
+                            "model": "PAY_AS_YOU_GO",
+                            "value": 0.7742
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
+
 ### OCI-Python-SDK:
 https://github.com/oracle/oci-python-sdk/tree/master
 
