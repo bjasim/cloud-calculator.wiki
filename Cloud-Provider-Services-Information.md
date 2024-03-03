@@ -42,6 +42,12 @@ Sample Response:
          ]
      }:
 
+### Request Limits(get request under other):
+
+20 per second
+
+150 per minute
+
 ### OCI-Python-SDK:
 https://github.com/oracle/oci-python-sdk/tree/master
 
@@ -82,12 +88,6 @@ https://github.com/oracle/oci-python-sdk/blob/master/scripts/wercker_validate.py
      except ServiceError:
 	     # We expect a service error here because we sent dummy auth information
 	     Pass
-
-### Request Limits(get request under other):
-
-20 per second
-
-150 per minute
 
 ### MIT License for python oci-sdk:
 
