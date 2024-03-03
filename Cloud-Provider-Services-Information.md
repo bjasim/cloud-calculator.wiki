@@ -59,15 +59,6 @@ except ServiceError:
 	# We expect a service error here because we sent dummy auth information
 	Pass
 
-### Oracle API Policy (important):
-
-In Oracle API Platform Cloud Service, you can apply API policies to secure, limit, and route requests sent to APIs. If the API requests do not meet the API policy criteria you specify, requests to APIs are rejected. A service account contains credentials. Policies using outbound calls or routing, refer to the account to provide the necessary credentials.
-
-Securing: Ensures that only requests that meet specific security criteria can interact with the APIs. Proper authentication is needed (config file, api keys).
-
-Limiting: Controls how many requests you can send to the APIs within a certain amount of time. Requests must be managed to not hit the request limits, this can temporarily block your access to the API if not managed right. 
-Routing: Ensures any api request is sent to the correct location. Location of requests need to be specified correctly. 
-
 ### Request Limits(get request under other):
 
 20 per second
