@@ -41,6 +41,16 @@ Sample Response:
              }
          ]
      }:
+### Compute Instance Differences:
+
+E3 Series
+Use Cases: Suitable for a broad range of general computing needs, including web and application servers.
+
+E4 Series
+Use Cases: Ideal for data-intensive applications that can benefit from higher core counts, such as batch processing, medium-sized databases, and enterprise applications.
+  
+E5 Series
+Use Cases: Targeted at demanding workloads such as large-scale databases, in-memory databases, big data analytics, and high-performance computing (HPC) applications.
 
 ### Request Limits(get request under other):
 
