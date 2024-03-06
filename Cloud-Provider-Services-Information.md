@@ -62,7 +62,7 @@ Sample Response:
 
 Each Oracle Cloud region offers a consistent set of more than 100 cloud services designed to run any application and they 
 provide consistent pricing in every region worldwide while other cloud providers charge a varying amount, depending on the region. 
-https://www.oracle.com/cloud/economics/. Here is a graph to display the consistent pricing compared to other providers. 
+https://www.oracle.com/cloud/economics/. Here is a graph to display the consistent pricing in different regions compared to other providers. 
 
 ![image](https://github.com/bjasim/cloud-calculator/assets/31862674/e924477e-4b44-45c4-af44-a848570bac0c)
 
