@@ -57,6 +57,13 @@ Sample Response:
              }
          ]
      }:
+
+### Consistent pricing and availability across all regions:
+
+Each Oracle Cloud region offers a consistent set of more than 100 cloud services designed to run any application and they 
+provide consistent pricing in every region worldwide, including government regions. https://www.oracle.com/cloud/economics/
+
+
 ### Compute Instance Differences:
 
 E3 Series
