@@ -64,6 +64,7 @@ Each Oracle Cloud region offers a consistent set of more than 100 cloud services
 provide consistent pricing in every region worldwide while other cloud providers charge a varying amount, depending on the region. 
 https://www.oracle.com/cloud/economics/
 
+![image](https://github.com/bjasim/cloud-calculator/assets/31862674/e924477e-4b44-45c4-af44-a848570bac0c)
 
 ### Compute Instance Differences:
 
