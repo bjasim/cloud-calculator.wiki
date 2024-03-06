@@ -1,5 +1,21 @@
 ##  Following page will provide information for each services by providers, which are used to generate final architectures.
 
+# Google Cloud Platform
+1. Compute (VM)
+A summary of various GCP VM Machine family and series:
+* 	General purpose: Best-Price best price-performance ratio for a variety of workloads.
+*	Storage-optimized: best for workloads that are low in core usage and high in storage density.
+*	Compute-optimized: highest performance per core on Compute Engine and optimized for compute-intensive workloads.
+*	Memory-optimized: ideal for memory-intensive workloads, offering more memory per core than other machine families, with up to 12 TB of memory.
+*	Accelerator-optimized: ideal for massively parallelized Compute Unified Device Architecture (CUDA) compute workloads, such as machine learning (ML) and high performance computing (HPC). This family is the best option for workloads that require GPUs.
+
+1.1 Overview and categorization
+*	Machine family: A curated set of processor and hardware configurations optimized for specific workloads. When you create a VM, you choose a predefined or custom machine type from your preferred machine family.
+*	Machine series: Machine families are further classified by series and generation. For example, the N1 series within the general-purpose machine family is the older version of the N2 series. A higher generation or series number usually indicates newer underlying CPU platforms or technologies. For example, the M3 series is the newer generation of the M2 series.
+*	Machine type: Every machine series has predefined machine types that provide a set of resources for your VM
+ 
+
+
 #  Amazon AWS
 * More information here
 
