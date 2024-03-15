@@ -29,7 +29,7 @@ A summary of various GCP VM Machine family and series:
 1. Once a user selects options within BudgetCloud they will be presented with Oracle and other cloud service configurations.
 2. Open https://www.oracle.com/ca-en/cloud/price-list/ and go to cloud cost estimator.
 3. Make note of the SKUs provided to you in the generated Oracle cloud service configuration.
-4. In the cost estimator "Add configurations" and use "Advanced Search" to enter each SKU and adjust as needed.
+4. In the cost estimator "Add configurations" and use "Advanced Search" to enter each SKU and fine tune as needed.
 
 *note* Cloud Service Configuration:
 This term can be used to describe the specific set of services (including their SKUs or equivalent identifiers) selected for a particular cloud provider. It reflects the choices made in terms of compute instances, network setup, database services, and storage options based on the user's input and the pricing information retrieved via API calls.
