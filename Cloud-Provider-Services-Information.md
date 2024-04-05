@@ -15,10 +15,50 @@ A summary of various GCP VM Machine family and series:
 *	Machine type: Every machine series has predefined machine types that provide a set of resources for your VM
  
 
+## AWS Pricing API
 
-#  Amazon AWS
-* More information here
+For BudgetCloud, we used the AWS Pricing API to fetch current aws prices for cloud services like EC2, S3, DynamoDB, SQL, EFS, EBS, VPC, etc. 
 
+
+### API Documentation
+
+- [AWS Price List Service API](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/price-changes.html)
+
+### Sample Pricing API Request with Boto3
+
+To use the Pricing API, you can incorporate the AWS SDK for Python, Boto3. Here's an example that fetches the pricing information for EC2 instances:
+
+```python
+import boto3
+import json
+
+client = boto3.client('pricing', region_name='us-east-1')
+
+response = client.get_products(
+    ServiceCode='AmazonEC2',
+    Filters=[
+        {'Type': 'TERM_MATCH', 'Field': 'instanceType', 'Value': 'm5.large'},
+        {'Type': 'TERM_MATCH', 'Field': 'operatingSystem', 'Value': 'Linux'}
+    ],
+    MaxResults=10
+)
+pass
+pricing_data = json.loads(response['PriceList'][0])
+print(json.dumps(pricing_data, indent=4))
+```
+
+### AWS SDKs
+AWS SDKs are available for various programming languages and platforms, allowing developers to interact with AWS services programmatically. These SDKs handle low-level details like authentication, retry logic, and error handling.
+
+* Python (Boto3): [Boto3 Doumentation](https://aws.amazon.com/sdk-for-python/) - This is what we used for our project
+* JavaScript (AWS SDK for JavaScript): [AWS SDK for JavaScript Documentation](https://docs.aws.amazon.com/sdk-for-javascript/index.html)
+* Java (AWS SDK for Java): [AWS SDK for Java Documentation](https://docs.aws.amazon.com/sdk-for-java/index.html)
+### Requirements
+* We need to create an IAM user and attach a policy called AWSPriceListServiceFullAccess
+* Configure this IAM user in the SDK kit during in the development/production setup to allow making API calls to the price list API
+### Notes
+* Make sure to keep the AWS user credential safe and secure where no one can access them
+* If the user credentials expires, we need to update the SDK/production server with new credentials
 #  Microsoft Azure
 * More information here
 
@@ -152,4 +192,4 @@ fitness for a particular purpose and noninfringement. in no event shall the
 authors or copyright holders be liable for any claim, damages or other
 liability, whether in an action of contract, tort or otherwise, arising
 from, out of or in connection with the software or the use or other dealings
-in the software.
+in the software.``````````
