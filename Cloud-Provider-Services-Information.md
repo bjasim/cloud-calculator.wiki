@@ -14,9 +14,7 @@ A summary of various GCP VM Machine family and series:
 *	Machine series: Machine families are further classified by series and generation. For example, the N1 series within the general-purpose machine family is the older version of the N2 series. A higher generation or series number usually indicates newer underlying CPU platforms or technologies. For example, the M3 series is the newer generation of the M2 series.
 *	Machine type: Every machine series has predefined machine types that provide a set of resources for your VM
  
-
-## AWS Pricing API
-
+# Amazon Web Services
 For BudgetCloud, we used the AWS Pricing API to fetch current aws prices for cloud services like EC2, S3, DynamoDB, SQL, EFS, EBS, VPC, etc. 
 
 
