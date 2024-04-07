@@ -70,6 +70,7 @@ Pricing is based on:
 * Database Memory: Gb/hour
 * Storage -SSD : Gb/Month
 
+
 4. Network
 
 4.1 Services 
