@@ -1,6 +1,9 @@
 ##  Following page will provide information for each services by providers, which are used to generate final architectures.
 
 # Google Cloud Platform
+
+![Screenshot 2024-01-31 203029](https://github.com/bjasim/cloud-calculator/assets/75142758/0734e6eb-9ac7-44f5-9717-61650c94e74a)
+
 1. Compute (VM)
 A summary of various GCP VM Machine family and series:
 * 	General purpose: Best-Price best price-performance ratio for a variety of workloads.
@@ -13,7 +16,67 @@ A summary of various GCP VM Machine family and series:
 *	Machine family: A curated set of processor and hardware configurations optimized for specific workloads. When you create a VM, you choose a predefined or custom machine type from your preferred machine family.
 *	Machine series: Machine families are further classified by series and generation. For example, the N1 series within the general-purpose machine family is the older version of the N2 series. A higher generation or series number usually indicates newer underlying CPU platforms or technologies. For example, the M3 series is the newer generation of the M2 series.
 *	Machine type: Every machine series has predefined machine types that provide a set of resources for your VM
- 
+
+![Screenshot 2024-01-31 204317](https://github.com/bjasim/cloud-calculator/assets/75142758/fea25b6c-97d1-4cb9-908a-636946e5704a)
+
+
+![Screenshot 2024-01-31 204407](https://github.com/bjasim/cloud-calculator/assets/75142758/20dacea7-f748-4fce-8317-decd8aa297ef)
+
+1.2 Pricing for machine types 
+
+Reference the website ; https://cloud.google.com/compute/vm-instance-pricing. This provides all the information regarding pricing for the different instances. The prices can be adjusted accordingly based on hourly or monthly.
+
+
+2.0 Storage
+
+2.1 Google Cloud Storage (Object Storage)
+* Pay as you go
+* **Nearline Storage**:  Nearline storage is a low-cost, highly durable storage service for storing infrequently accessed data. Nearline storage is ideal for data you plan to read or modify on average once per month or less
+* **Standard Storage**: Frequently Standard storage is best for data that is frequently accessed ("hot" data) and/or stored for only brief periods of time.
+* **Coldline Storage**: Coldline storage is a very-low-cost, highly durable storage service for storing infrequently accessed data. Coldline storage is a better choice than Standard storage or Nearline storage in scenarios where slightly lower availability, a 90-day minimum storage duration, and higher costs for data access are acceptable trade-off. Coldline storage is ideal for data you plan to read or modify at most once a quarter
+* **Cold**: Rarely accessed data, very low storage cost, higher access fees.
+* **Archive**: Long-term storage, lowest cost, highest access fees.
+
+**This table shows the price of only NA region**
+
+
+![Screenshot 2024-02-05 165302](https://github.com/bjasim/cloud-calculator/assets/75142758/bfdf3b65-cb7c-40d4-b2fe-738838767615)
+
+2.2 GCP Filestore
+* Filestore pricing is based on 3 things
+* Service Tier : The tier of the storage instance like , Basic HDD(Basic), Basic SSD(Premium), Zonal (high scale) and Enterprise
+2.2.1 Transactions and data transfer
+**Following price is based on Toronto region on a monthly basis**
+
+![Screenshot 2024-02-05 180618](https://github.com/bjasim/cloud-calculator/assets/75142758/f5a69c99-73b1-4313-b1f4-4d2b37f717bd)
+
+**based on US-central**
+
+![Screenshot 2024-02-05 180759](https://github.com/bjasim/cloud-calculator/assets/75142758/e292d592-04a7-41a6-97b0-72de84ae00cd)
+
+3.Databases
+
+3.1 Services
+* **Cloud SQL for MySQL**: Fully managed mySQL database hosted in the cloud with automatic backups, patch management and high availability
+* **Cloud SQL for PostgreSQL** : Same functionality but in PostgreSQL
+* **Cloud SQL for SQL Server**: Same functionality but using SQL Server
+
+There are 2 types of database services:
+* Cloud SQL Enterprise: Best for general purpose workloads
+* Cloud SQL Enterprise Plus: Best for high performance workloads 
+
+Pricing is based on:
+* Database Compute power : Per vCpu/Hour
+* Database Memory: Gb/hour
+* Storage -SSD : Gb/Month
+
+4. Network
+
+4.1 Services 
+*Cloud DNS:
+*Cloud CDN (Content Delivery Network)
+* Auto Scaling and Load Balancing: 
+
 # Amazon Web Services
 For BudgetCloud, we used the AWS Pricing API to fetch current aws prices for cloud services like EC2, S3, DynamoDB, SQL, EFS, EBS, VPC, etc. 
 
@@ -21,6 +84,11 @@ For BudgetCloud, we used the AWS Pricing API to fetch current aws prices for clo
 ### API Documentation
 
 - [AWS Price List Service API](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/price-changes.html)
+
+* Basic HDD/SSD: Basic-tier Filestore instances are suitable for file sharing, software development, and use with GKE workloads. You can choose either HDD or SSD for storing data, with SSD offering greater performance at a higher cost.
+* Zonial: 
+* Enterprise: Enterprise instances are designed for enterprise-grade network file system (NFS) workloads, critical applications such as SAP, and GKE workloads. It supports regional high availability and data replication over multiple zones for resilience within a region.
+
 
 ### Sample Pricing API Request with Boto3
 
