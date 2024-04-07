@@ -57,8 +57,55 @@ AWS SDKs are available for various programming languages and platforms, allowing
 ### Notes
 * Make sure to keep the AWS user credential safe and secure where no one can access them
 * If the user credentials expires, we need to update the SDK/production server with new credentials
-#  Microsoft Azure
-* More information here
+
+# Microsoft Azure
+
+Azure is Microsoft's cloud computing platform, offering a range of services for building, testing, deploying, and managing applications and services through Microsoft-managed data centers.
+
+## Compute Services
+- **Azure Virtual Machines (VMs)**: Scalable on-demand VMs for a variety of applications.
+- **Azure App Services**: Platform for hosting web applications, RESTful APIs, and mobile back ends.
+- **Azure Functions**: Serverless compute service for running event-driven code without provisioning or managing servers.
+
+## Storage Solutions
+- **Azure Blob Storage**: Object storage for storing large amounts of unstructured data.
+- **Azure File Storage**: Managed file shares for cloud or on-premises access.
+- **Azure Table Storage**: NoSQL store for schemaless storage of structured data.
+- **Azure Queue Storage**: Messaging queue for reliable communications between application components.
+
+## Networking
+- **Azure Virtual Network**: Provision private networks and connect to on-premises datacenters.
+- **Azure Load Balancer**: High-performance and low-latency layer 4 load balancing.
+- **Azure Content Delivery Network (CDN)**: Secure and reliable global content delivery network.
+
+## Databases
+- **Azure SQL Database**: Fully managed relational database with auto-scale and integrated intelligence.
+- **Azure Cosmos DB**: Globally distributed, multi-model database service for NoSQL solutions.
+
+## AI and Machine Learning
+- **Azure Machine Learning**: Cloud service for training, deploying, and managing machine learning models.
+- **Azure Cognitive Services**: APIs and services for AI-powered insights to build intelligent applications.
+
+## Development and Management Tools
+- **Azure DevOps**: Suite of development collaboration tools including Azure Repos, Azure Pipelines, and Azure Boards.
+- **Azure Portal**: Web-based user interface for managing Azure resources.
+- **Azure CLI and PowerShell**: Command-line tools for managing Azure resources.
+
+## Security and Compliance
+- **Azure Security Center**: Unified security management system providing advanced threat protection.
+- **Azure Compliance**: Comprehensive set of compliance standards and certifications.
+
+## Documentation and Support
+- Comprehensive resources, guides, tutorials, and reference documentation for all Azure services.
+  [Official Azure Documentation](https://docs.microsoft.com/en-us/azure/)
+
+## Pricing and Cost Management
+- Tools and resources to estimate and manage Azure expenses efficiently.
+  [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/)
+
+## API Documentation
+- Detailed API documentation for developers to integrate and manage Azure services.
+  [Azure API Documentation](https://docs.microsoft.com/en-us/azure/?product=all)
 
 #  Oracle Cloud Infrastructure (OCI)
 
